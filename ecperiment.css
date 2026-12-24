@@ -1,0 +1,44 @@
+
+body {
+    background-color: #eef2f8;
+    font-family: purple;
+    margin: 20px;
+}
+
+h1 {
+    background-color: #12345a;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+form {
+    background-color: rgb(126, 91, 91);
+    width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid #12345a;
+    border-radius: 10px;
+}
+
+label {
+    display: inline-block;
+    width: 130px;
+    margin: 8px;
+}
+
+input, select, textarea {
+    padding: 7px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    background-color: blue;
+    
+}
+
+input[type="reset"] {
+    background-color: gray;
+    
+}
+
